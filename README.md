@@ -30,6 +30,6 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-This takes about 10 seconds. Figures are saved to `figures/` and every number in the report is saved to `results.json`. Every section uses a fixed random seed, so the results are exactly reproducible. Each section file can also be run on its own (for example `python section4_tipping_point.py`).
+Figures are saved to `figures/` and every number in the report is saved to `results.json`. Every section uses a fixed random seed, so the results are exactly reproducible. Each section file can also be run on its own (for example `python section4_tipping_point.py`).
 
 Tested with Python 3.13, NumPy 2.5 and Matplotlib 3.11.
